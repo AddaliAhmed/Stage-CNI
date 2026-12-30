@@ -6,7 +6,7 @@
 <body>
   <?php
   //connection au serveur:
-  $cnx = mysqli_connect( "localhost", "root", "" ,"bf_arabe" ) ;
+  $cnx = mysqli_connect( "localhost", "root", "" ,"bd_arabe" ) ;
   //récupération de la variable d'URL,
   //qui va nous permettre de savoir quel enregistrement modifier
   $id  = $_GET["idParticipant"] ;
